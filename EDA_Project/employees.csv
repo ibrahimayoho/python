@@ -1,0 +1,16 @@
+employee_id,name,department,city,gender,age,salary,experience_years,performance_score
+1,Arun,Sales,Chennai,Male,25,30000,2,7
+2,Priya,HR,Chennai,Female,28,45000,4,8
+3,Rahul,IT,Bangalore,Male,30,60000,6,9
+4,Divya,IT,Chennai,Female,32,75000,8,9
+5,Karthik,Finance,Mumbai,Male,35,90000,10,8
+6,Meena,Sales,Chennai,Female,27,52000,4,8
+7,Suresh,IT,Bangalore,Male,29,65000,5,9
+8,Anitha,HR,Mumbai,Female,31,48000,6,7
+9,Vijay,Sales,Chennai,Male,26,40000,3,6
+10,Lakshmi,Finance,Mumbai,Female,33,70000,8,8
+11,Ram,IT,Bangalore,Male,24,55000,2,7
+12,Geetha,HR,Chennai.Female,28,50000,5,8
+13,Mani,Finane,Mumbai,Male,40,95000,15,9
+14,Keerthi,Sales,Chennai,Fenale,29,58000,6,9
+15,Rajesh,IT,Bangalore,Male,36,80000,12,10

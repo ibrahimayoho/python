@@ -1,0 +1,7 @@
+id,name,department,salary,age,joining_date,city
+1,Arun,Sales,30000,25,2023-01-10,Chennai
+2,Priya,HR,45000,28,2023-02-15,Mumbai
+3,Rahul,IT,,30,2023-03-10,bangalore
+4,Divya,IT,75000,32,2023-04-20,Chennai
+5,Karthik,Finance,90000,,2023-05-25,Madurai
+6,Meena,Sales,52000,29,2023-06-19,Chennai
